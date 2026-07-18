@@ -64,3 +64,5 @@ To contribute to the JWT Authentication Service, follow these steps:
 4. Commit your changes: `git commit -m "Add new feature"`
 5. Push your changes: `git push origin feature/new-feature`
 6. Create a pull request: `git pull-request`
+
+<!-- cleaner this way -->
