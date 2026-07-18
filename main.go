@@ -39,4 +39,5 @@ func main() {
 	// Start the server
 	fmt.Printf("Server listening on port %d\n", cfg.Port)
 	log.Fatal(http.ListenAndServe(fmt.Sprintf(":%d", cfg.Port), nil))
+// rewrote this part
 }
