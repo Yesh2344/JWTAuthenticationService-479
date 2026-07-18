@@ -66,3 +66,5 @@ To contribute to the JWT Authentication Service, follow these steps:
 6. Create a pull request: `git pull-request`
 
 <!-- cleaner this way -->
+
+<!-- was easier to read this way -->
