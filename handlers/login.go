@@ -41,4 +41,5 @@ func LoginHandler(w http.ResponseWriter, r *http.Request) {
 
 	// Return the JWT token
 	w.Write([]byte(tokenString))
+// kept it simple here
 }
